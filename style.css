@@ -1,88 +1,166 @@
 
 
 *{
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    font-family: Arial, sans-serif;
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
 }
 
-body {
-    background: linear-gradient(120deg, #4facfe, #00f2fe);
-    height: 100vh;
-    display: flex;
-    justify-content: center;
-    align-items: center;
+/* Background */
+
+body{
+  background:
+  linear-gradient(
+    rgba(0,0,0,0.45),
+    rgba(0,0,0,0.25)
+  ),
+  url("https://images.unsplash.com/photo-1582719508461-905c673771fd")
+  no-repeat center center/cover;
+
+  min-height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  overflow: hidden;
 }
 
-.container {
-    background: white;
-    padding: 30px;
-    width: 90%;
-    max-width: 500px;
-    border-radius: 12px;
-    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+/* Main Container */
+
+.container{
+    width:420px;
+    padding:35px;
+
+    background: rgba(255,255,255,0.15);
+    backdrop-filter: blur(10px);
+
+    border-radius:15px;
+    border:1px solid rgba(255,255,255,0.3);
+
+    box-shadow:0 15px 40px rgba(0,0,0,0.3);
+
+    animation: fadeIn 1s ease;
 }
 
-h1 {
-    text-align: center;
-    margin-bottom: 20px;
+/* Title */
+
+.container h1{
+    text-align:center;
+    margin-bottom:25px;
+    color:white;
+    font-size:28px;
 }
 
-.form-group {
-    margin-bottom: 15px;
-    display: flex;
-    flex-direction: column;
+/* Form groups */
+
+.form-group{
+    display:flex;
+    flex-direction:column;
+    margin-bottom:15px;
 }
 
-label {
-    margin-bottom: 5px;
-    font-weight: bold;
+/* Labels */
+
+label{
+    margin-bottom:6px;
+    color:white;
+    font-weight:600;
 }
 
-input, select, textarea {
-    padding: 10px;
-    border: 1px solid #ccc;
-    border-radius: 6px;
-    font-size: 14px;
+/* Inputs */
+
+input, select, textarea{
+    padding:10px;
+    border:none;
+    border-radius:8px;
+    outline:none;
+    font-size:14px;
+
+    background:rgba(255,255,255,0.8);
 }
 
-textarea {
-    resize: none;
-    height: 80px;
+/* Input focus effect */
+
+input:focus,
+select:focus,
+textarea:focus{
+    box-shadow:0 0 5px #00c3ff;
 }
 
-button {
-    width: 100%;
-    padding: 12px;
-    background: #4facfe;
-    border: none;
-    color: white;
-    font-size: 16px;
-    border-radius: 6px;
-    cursor: pointer;
-    transition: 0.3s;
+/* Textarea */
+
+textarea{
+    resize:none;
+    height:80px;
 }
 
-button:hover {
-    background: #007bff;
+/* Button */
+
+button{
+    margin-top:10px;
+    padding:12px;
+
+    border:none;
+    border-radius:8px;
+
+    background: linear-gradient(45deg,#00c6ff,#0072ff);
+
+    color:white;
+    font-size:16px;
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:0.3s;
 }
 
-.error {
-    color: red;
-    font-size: 12px;
+/* Button hover */
+
+button:hover{
+    transform:scale(1.05);
+    background: linear-gradient(45deg,#0072ff,#00c6ff);
 }
 
-#successMessage {
-    color: green;
-    text-align: center;
-    margin-top: 10px;
-    font-weight: bold;
+/* Error message */
+
+.error{
+    color:#ff4d4d;
+    font-size:12px;
+}
+
+/* Success message */
+
+#successMessage{
+    text-align:center;
+    color:#00ff88;
+    font-weight:bold;
+    margin-top:10px;
+}
+
+/* Animation */
+
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateY(-20px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
 }
 
 /* Responsive */
-@media (max-width: 600px) {
-    .container {
-        padding: 20px;
-    }
+
+@media(max-width:500px){
+
+.container{
+    width:90%;
+    padding:25px;
+}
+
+.container h1{
+    font-size:22px;
+}
+
 }

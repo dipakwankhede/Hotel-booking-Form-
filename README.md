@@ -38,3 +38,109 @@ College: Sarswati College, Shegaon
 * Add date validation logic to ensure the check-out date is later than the check-in     date.                                                                     
 GitHub Backend Link:
 (https://github.com/dipakwankhede/Hotel-booking-Form-)
+
+
+Daily Progress Report
+Day 03  and Day 04 Report
+Date: 05/03/2026 and Date: 06/03/2026 
+In Time: 3:30 pm
+Out Time: 7:50 pm
+Name: Dipak Wankhede
+College: Sarswati College, Shegaon
+
+
+
+Hotel Booking Form
+
+A responsive Hotel Room Booking Form built using HTML, CSS, and JavaScript and add imges folder.
+This project demonstrates form validation, responsive UI design, and dynamic date handling for a hotel reservation system.
+
+📌 Project Objective
+
+The goal of this project is to design and develop a functional hotel booking form that allows users to select booking dates, choose room types, and submit reservation details while ensuring proper form validation.
+
+This project helps in practicing:
+
+Form validation
+
+Responsive web design
+
+Dynamic form behavior using JavaScript
+
+Frontend development fundamentals
+
+
+1️⃣ Booking Form Fields
+
+The form includes the following fields:
+
+Check-in Date – Select the arrival date.
+
+Check-out Date – Select the departure date.
+
+Room Type – Dropdown selection:
+
+Single Room
+
+Double Room
+
+Suite
+
+Deluxe
+
+Guest Count – Number input for guests.
+
+Special Requests – Optional message box for extra requests.
+
+Submit Button – Sends the booking request after validation.
+
+2️⃣ Form Validation
+
+JavaScript validation ensures:
+
+Required fields cannot be empty
+
+Check-out date must be after check-in date
+
+Guest number must be valid
+
+Error messages appear if input is incorrect
+
+3️⃣ Responsive Design
+
+The interface is designed to work across multiple devices:
+
+💻 Desktop
+
+📱 Mobile
+
+📟 Tablet
+
+Technologies used:
+
+CSS Flexbox
+
+Responsive layout
+
+Modern UI styling
+
+4️⃣ Dynamic Behavior
+
+JavaScript is used to:
+
+Prevent selecting past dates
+
+Ensure check-out date is later than check-in
+
+Display validation messages
+
+Show booking success message
+
+🛠️ Technology Stack
+Technology	Purpose
+HTML5	Structure of the booking form
+CSS3	Styling and responsive design
+JavaScript	Form validation and dynamic behavior
+
+GitHub Backend Link:
+(https://github.com/dipakwankhede/Hotel-booking-Form-)
