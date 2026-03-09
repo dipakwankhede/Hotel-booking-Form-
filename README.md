@@ -144,3 +144,37 @@ JavaScript	Form validation and dynamic behavior
 
 GitHub Backend Link:
 (https://github.com/dipakwankhede/Hotel-booking-Form-)
+
+
+Daily Progress Report
+Day 06 
+Date: 09/03/2026 
+In Time: 10:30 pm
+Out Time: 12:12 pm
+Name: Dipak Wankhede
+College: Sarswati College, Shegaon.
+
+(Final Report)
+
+* The Hotel Booking Website is a frontend web application developed using HTML, CSS, and JavaScript. The main purpose of this project is to provide an easy and user-friendly interface for hotel room reservations.
+
+* HTML is used to create the structure of the webpage and design the booking form.
+
+* Features:
+Check-in & Check-out Date Picker
+Date Validation (Check-out > Check-in)
+Room Type Selection (Single, Double, Suite)
+Guest Count Input
+Special Requests Textarea
+Responsive Design (Mobile, Tablet, Desktop)
+
+* Through this project, the following skills were developed:
+Designing web forms using HTML
+Styling web pages using CSS
+Implementing form validation using JavaScript
+Uploading and managing projects using Git and GitHub
+Deploying websites using GitHub Pages
+Understanding the basic workflow of frontend.
+
+* GitHub Backend Link:
+(https://github.com/dipakwankhede/Hotel-booking-Form-)
